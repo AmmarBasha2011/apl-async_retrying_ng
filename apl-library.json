@@ -1,0 +1,20 @@
+{
+  "name": "async_retrying_ng",
+  "package": "async-retrying-ng",
+  "version": "1.0.0",
+  "title": "مكتبة async_retrying_ng للغة APL",
+  "description": "مكتبة async_retrying_ng للغة APL. كلمات عربية للغة APL تلف حزمة async_retrying_ng.",
+  "entry": "async_retrying_ng_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "async-retrying-ng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "async_retrying_ng"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-async_retrying_ng"
+}
